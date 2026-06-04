@@ -7,8 +7,10 @@
 
 정리하면, 스코프가 변수 접근 범위를 결정하는 규칙이라면, 클로저는 함수가 그 스코프를 기억해 실행 이후에도 접근할 수 있게 하는 메커니즘입니다.
 
-**keywords:** Lexical Scope, Outer Function, Inner Function, 함수가 선언된 위치
+
+**keywords:** Lexical Scope, Outer Function, Inner Function, 함수가 선언된 위치   
 **꼬리:** Scope Chain, Closure 활용 예시, Closure 문제점
+
 ---
 
 ### 이벤트 루프에 대해서 설명해주세요.
@@ -16,12 +18,20 @@
 자바스크립트는 싱글 스레드 언어이기 때문에, 콜 스택에서 한번에 하나에 작업을 동기적으로 실행합니다. 여기서 응답이 오래 걸리는 네트워크 요청이 발생한다면 애플리케이션이 멈추는 현상을 겪을 수 있습니다. 이벤트 루프를 통해 이러한 작업을 비동기로 처리합니다.
 
 `setTimeout`, `fetch()` 와 같은 비동기 API가 호출이 되면 브라우저의 Web API에 위임됩니다. 이후 작업이 완료되면 콜백이 큐에 들어가고, 이벤트 루프는 콜스택이 비었을 때 큐에 있는 작업을 다시 콜 스택으로 가져와 실행합니다.   
-이때 큐에는 크게 매크로테스크큐와 마이크로테스크큐가 있습니다. `Promise`, `async/await` 작업은 마이크로테스크큐에 들어가고 `setTimeout` 및 `DOM 이벤트` 등은 매크로테스크큐에 들어갑니다. 콜 스택에서 실행 중인 동기 코드가 끝나면 마이크로테스크 큐가 먼저 비워지고, 그 다음 매크로테스크큐가 비워집니다.
+이때 큐에는 크게 매크로테스크큐와 마이크로테스크큐가 있습니다. `Promise`, `async/await` 작업은 마이크로테스크큐에 들어가고 `setTimeout` 및 `DOM 이벤트` 등은 매크로테스크큐에 들어갑니다. 동기 코드 실행이 끝나면 먼저 마이크로태스크 큐를 모두 처리하고, 그 이후 매크로태스크 큐의 작업을 하나 가져와 실행합니다.
 
 이 구조 덕분에 자바스크립트는 싱글 스레드임에도 불구하고, UI 이벤트 및 네트워크 요청 등을 논블로킹 방식으로 처리 할 수 있습니다.
 
 
 **keywords:** Call Stack, Macrotask Queue, Microtask Queue, Single Thread, Run to Completion, setTimeout(Web APIs), async, Non-blocking
+**꼬리**: setTimeout(fn, 0) 은 바로 실행 되나요?, 아래 코드의 실행 순서를 설명해주세요., Promise가 setTimeout보다 먼저 실행되는 이유는?
+
+```js
+console.log(1);
+setTimeout(() => console.log(2), 0);
+Promise.resolve().then(() => console.log(3));
+console.log(4);
+```
 
 ---
 
