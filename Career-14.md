@@ -49,7 +49,7 @@ CORS를 허용하려면 서버가 응답 헤더를 통해 허용 가능한 출�
 
 - SOP는 인터넷 표준이나 고정된 규칙이 아니라 일반적인 브라우저 보안 정책   
 
-**keywords:** Same-Origin Policy, Origin, Protocol/Domain/Port, Access-Control-Allow-Origin, SOP
+**keywords:** Same-Origin Policy, Origin, Protocol/Domain/Port, Access-Control-Allow-Origin, SOP   
 **꼬리:** Preflight Request, CORS는 서버 에러인가요?, Postman에서는 되는데 브라우저에서는 안 되는 이유는?
 
 ---
