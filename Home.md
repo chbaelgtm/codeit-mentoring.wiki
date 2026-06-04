@@ -1,5 +1,7 @@
 # Welcome to the codeit-mentoring wiki!
 
+해당 위키는 코드잇 커리어 프로그램 멘티들을 위해 작성 되었습니다. 💯 
+
 ---
 
 ## Mock Interview
