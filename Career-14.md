@@ -60,9 +60,9 @@ CORS를 허용하려면 서버가 응답 헤더를 통해 허용 가능한 출�
 2. 선언적 프로그래밍을 따르고 있습니다. 개발자는 화면이 어떤 상태여야 하는지만 선언하고, 실제 DOM 업데이트는 React가 처리합니다.
 3. JSX 구문을 사용하므로, JavaScript 안에서 HTML 구조를 표현 가능하고 해당 구문에 상태와 핸들러를 쉽게 바인딩할 수 있습니다.
 4. 단방향 데이터 흐름을 따르기 때문에, 데이터 흐름을 추적 및 예측하기 쉽다는 특징도 있습니다.(부모 → 자식 방향으로 데이터가 흐르기 때문에 상태 변화를 추적하기 쉬움)
-5. 가상돔을 통해 실제 DOM에 반영해야하는 내용을 계산하고 이를 반영해줍니다. React는 상태 변경 시 Virtual DOM에 변경 사항을 먼저 반영하고, 이전 Virtual DOM과 비교하여 실제 변경된 부분만 DOM에 반영합니다. 이를 통해 비용이 큰 DOM 조작을 최소화할 수 있습니다. 
+5. 가상돔을 통해 실제 DOM에 반영해야하는 내용을 계산하고 이를 반영해줍니다. React는 상태 변경 시 Virtual DOM에 변경 사항을 먼저 반영하고, 이전 Virtual DOM과 비교하여(diffing) 실제 변경된 부분만 DOM에 반영합니다. 이를 통해 비용이 큰 DOM 조작을 최소화할 수 있습니다. 
 
 정리하면 React는 컴포넌트 기반 구조, 선언형 프로그래밍, 단방향 데이터 흐름을 바탕으로 UI를 효율적으로 관리할 수 있도록 도와주는 라이브러리이며, 풍부한 생태계 또한 큰 장점이라고 생각합니다.
 
 **keywords:** Component Based UI, Declarative Programming, Virtual DOM, JSX, One-way Data Flow, Ecosystem   
-**꼬리:** Virtual DOM이 실제 DOM보다 빠른가요?, React에서 상태가 변경되면 무슨 일이 발생하나요?, useEffect는 언제 실행되나요?, eslint exhaustive-deps 규칙은 왜 존재하나요?
+**꼬리:** Virtual DOM이 실제 DOM보다 빠른가요?, React에서 상태가 변경되면 무슨 일이 발생하나요?, useEffect는 언제 실행되나요?, eslint exhaustive-deps 규칙은 왜 존재하나요?, 재조정(Reconciliation)에 대해서 설명해주세요.
