@@ -65,6 +65,28 @@ CORS를 허용하려면 서버가 응답 헤더를 통해 허용 가능한 출�
 정리하면 React는 컴포넌트 기반 구조, 선언형 프로그래밍, 단방향 데이터 흐름을 바탕으로 UI를 효율적으로 관리할 수 있도록 도와주는 라이브러리이며, 풍부한 생태계 또한 큰 장점이라고 생각합니다.
 
 - 리액트는 가상돔을 사용하기 때문에 빠르지 않습니다. 실제 DOM 조작이 느린편도 아닙니다. 메모리상에서 변경 사항을 비교하고 필요한 부분만 DOM 업데이트를 최소화하기 때문에 효율적입니다.
+```js
+// 선언적 프로그래밍 예시
+function Login() {
+  // 개발자는 isLogin 상태를 정의하고, JSX 구문에 이를 바인딩
+  const [isLogin, setIsLogin] = useState(false);
+
+  // 로그인 버튼 이벤트 핸들러를 통해 상태를 업데이트 해주면 리액트가 업데이트 된 상태를 보여주기 위해 실제DOM 업데이트
+
+  return (
+    <>
+      <button onClick={() => setIsLogin(true)}>
+        로그인
+      </button>
+
+      <p style={{ color: isLogin ? 'green' : 'black' }}>
+        {isLogin ? '로그인 완료' : '로그인 필요'} // 개발자는 로그인 여부에 따라 어떤 UI가 보여지는지만 정의
+      </p>
+    </>
+  );
+}
+
+```
 
 **keywords:** Component Based UI, Declarative Programming, Virtual DOM, JSX, One-way Data Flow, Ecosystem   
 **꼬리:** Virtual DOM이 실제 DOM보다 빠른가요?, React에서 상태가 변경되면 무슨 일이 발생하나요?, useEffect는 언제 실행되나요?, eslint exhaustive-deps 규칙은 왜 존재하나요?, 재조정(Reconciliation)에 대해서 설명해주세요.
