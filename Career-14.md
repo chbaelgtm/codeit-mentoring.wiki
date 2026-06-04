@@ -36,6 +36,21 @@ console.log(4);
 ---
 
 ### CORS에 대해서 설명해주세요.
+CORS는 Cross-Origin Resource Sharing의 약자로 브라우저에서 교차출처로 자원을 공유하는 방법을 의미합니다.   
+여기서 말하는 Origin 은 URL 구조에서 protocol, host, port 를 합친것을 의미합니다.   
+브라우저는 기본적으로 SOP(Same-Origin Policy)를 따르기 때문에 교차출처 자원의 접근을 제한합니다. 이는, 외부에서 자원을 함부로 가져가지 못하게 방어하도록 해줍니다. 하지만, 실제 웹 개발에서는 다른 출처의 API나 리소스를 사용하는 경우가 많기 때문에, 브라우저는 이를 안전하게 허용하기 위한 메커니즘으로 CORS를 제공합니다.
+
+CORS를 허용하려면 서버가 응답 헤더를 통해 허용 가능한 출처를 브라우저에 알려주어야 합니다.   
+대표적으로 Access-Control-Allow-Origin 헤더를 사용하며, 브라우저는 해당 헤더를 확인한 후 응답을 자바스크립트 코드에서 접근할 수 있도록 허용합니다.   
+만약 서버가 해당 헤더를 제공하지 않거나 허용되지 않은 출처라면 브라우저가 응답 접근을 차단합니다.
+
+정리하면, SOP가 자원 접근을 제한하는 보안 정책이라면, CORS는 서버와 브라우저가 협력하여 교차 출처 자원 접근을 안전하게 허용하는 메커니즘입니다.
+
+
+- SOP는 인터넷 표준이나 고정된 규칙이 아니라 일반적인 브라우저 보안 정책   
+
+**keywords:** Same-Origin Policy, Origin, Protocol/Domain/Port, Access-Control-Allow-Origin, SOP
+**꼬리:** Preflight Request, CORS는 서버 에러인가요?, Postman에서는 되는데 브라우저에서는 안 되는 이유는?
 
 ---
 
