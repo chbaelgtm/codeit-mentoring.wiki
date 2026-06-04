@@ -23,7 +23,7 @@
 이 구조 덕분에 자바스크립트는 싱글 스레드임에도 불구하고, UI 이벤트 및 네트워크 요청 등을 논블로킹 방식으로 처리 할 수 있습니다.
 
 
-**keywords:** Call Stack, Macrotask Queue, Microtask Queue, Single Thread, Run to Completion, setTimeout(Web APIs), async, Non-blocking
+**keywords:** Call Stack, Macrotask Queue, Microtask Queue, Single Thread, Run to Completion, setTimeout(Web APIs), async, Non-blocking   
 **꼬리**: setTimeout(fn, 0) 은 바로 실행 되나요?, 아래 코드의 실행 순서를 설명해주세요., Promise가 setTimeout보다 먼저 실행되는 이유는?
 
 ```js
