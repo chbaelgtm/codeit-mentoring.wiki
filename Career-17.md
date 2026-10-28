@@ -1,6 +1,12 @@
 ### HTTP Methods 란 무엇이고, GET, POST에 대해 설명해주세요.
 
-- keywords: 안전성(Safe)과 멱등성(Idempotent), Payload/Request Body/Query Parameter, HTTP, 네트워
+```
+HTTP 메서드는 클라이언트가 서버의 리소스에 대해 어떤 동작을 수행하고 싶은지 나타내는 요청 방식입니다. 대표적으로 GET, POST, PUT, PATCH, DELETE 등이 있습니다.
+GET은 리소스를 조회할 때 사용하는 메서드로, 안전성과 멱등성을 가집니다. 안전성은 요청이 서버의 상태 변경을 의도하지 않는 성질이고, 멱등성은 동일한 요청을 여러 번 수행하더라도 서버에 미치는 의도된 효과가 한 번 수행했을 때와 같은 성질입니다.
+POST는 서버에 데이터를 제출하여 처리를 요청하는 메서드입니다. 주로 리소스 생성이나 특정 작업 실행에 사용되며, 일반적으로 안전성과 멱등성을 보장하지 않습니다.
+또한 GET은 일반적으로 URL의 Query Parameter를 통해 조회 조건을 전달하고, POST는 Request Body를 통해 데이터를 전달합니다. 다만 Query Parameter와 Request Body의 사용 여부가 메서드 자체를 정의하는 기준은 아닙니다.
+```
+- keywords: 안전성(Safe)과 멱등성(Idempotent), Payload/Request Body/Query Parameter, HTTP, 네트워크
 - 꼬리:   
 "GET 요청에도 바디(Body)를 실어 보낼 수 있나요? 기술적으로 가능한지와 별개로 왜 안티패턴으로 여겨질까요?"   
 "POST와 PUT, PATCH는 각각 어떤 상황에 쓰는 것이 맞나요? (특히 멱등성 관점에서)"
@@ -11,7 +17,15 @@ HTTP GET은 여러번 요청해도 서버의 상태를 변경하지 않으므로
 
 ---
 
-### JavaScript 호이스팅이란 무엇인가요?
+### JavaScript 호이스팅이란 무엇인가요?   
+
+```
+호이스팅은 JavaScript에서 변수와 함수 선언이 코드 실행 전에 해당 스코프에 등록되기 때문에, 선언문보다 앞에서도 식별자를 참조할 수 있는 것처럼 보이는 현상입니다.
+JavaScript 엔진은 실행 컨텍스트를 생성하면서 식별자에 대한 바인딩을 준비합니다.
+이때 var로 선언한 변수는 undefined로 초기화되기 때문에 선언 이전에 접근해도 오류가 발생하지 않습니다.
+반면 let과 const도 호이스팅되지만, 선언문의 초기화 단계에 도달하기 전까지 TDZ(Temporal Dead Zone)에 있기 때문에 접근하면 ReferenceError가 발생합니다.
+함수 선언문은 함수 객체가 미리 준비되므로 선언 이전에도 호출할 수 있지만, 함수 표현식은 변수의 초기화 방식에 영향을 받습니다.
+```
 
 - keywords: 
 - 꼬리:   
