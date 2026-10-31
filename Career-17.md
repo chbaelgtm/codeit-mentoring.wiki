@@ -83,6 +83,8 @@ HTTPS인 경우에는 TLS 핸드 쉐이크를 거칩니다.
 <img width="677" height="353" alt="image" src="https://github.com/user-attachments/assets/6ec1cf9b-f842-4812-8691-32a4464e110a" />
 <img width="673" height="331" alt="image" src="https://github.com/user-attachments/assets/42fcb9bb-f451-40a6-9f2b-95f85e2b5072" />
 
+SYN: Synchronize = 동기화
+ACK: Acknowledgment = 승인(확인)
 
 - keywords: Network, TCP, 3-Way handshake, TLS, Client-Server, Rendering
 - 꼬리:   
