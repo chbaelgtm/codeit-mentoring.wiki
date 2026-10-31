@@ -80,6 +80,12 @@ HTTPS인 경우에는 TLS 핸드 쉐이크를 거칩니다.
 - 페인팅된 레이어들을 올바른 순서로 합쳐 최종적으로 사용자 모니터 화면에 렌더링 -> 컴포지팅(Compositing)
 ```
 
+<img width="677" height="353" alt="image" src="https://github.com/user-attachments/assets/6ec1cf9b-f842-4812-8691-32a4464e110a" />
+<img width="673" height="331" alt="image" src="https://github.com/user-attachments/assets/42fcb9bb-f451-40a6-9f2b-95f85e2b5072" />
+
+
 - keywords: Network, TCP, 3-Way handshake, TLS, Client-Server, Rendering
 - 꼬리:   
-"만약 웹사이트에 접속했는데 화면이 하얗게 뜬 상태로 로딩이 길어진다면, 렌더링 파이프라인의 어느 단계에서 병목이 생겼을 가능성이 높을까요?"
+"만약 웹사이트에 접속했는데 화면이 하얗게 뜬 상태로 로딩이 길어진다면, 렌더링 파이프라인의 어느 단계에서 병목이 생겼을 가능성이 높을까요?"   
+"display: none과 visibility: hidden의 차이는"   
+"JavaScript가 HTML 파싱을 차단하는 이유는?"
