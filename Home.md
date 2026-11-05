@@ -11,3 +11,7 @@
 
 ## 사전 과제
 - [[사전 과제]]
+
+## 유용한 자료
+
+- https://protocol-explorer-alpha.vercel.app/
