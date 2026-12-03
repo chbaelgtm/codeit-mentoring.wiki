@@ -39,8 +39,15 @@ JavaScript는 Prototype 기반 언어라고 불리며, 여기서 말하는 프�
 
 ### TypeScript any 와 unknown의 차이는 무엇인가요?
 
-- keywords: 
+타입 스크립트에서 any 와 unknown은 타입 종류이며 타입 어노테이션(Type Annotation)을 통해 명시가 가능합니다. 이 둘에 차이는 any 라고 명시하면 타입스크립트 컴파일러가  타입 추론을 하지않고 컴파일 단계에서 어떤 값을 할당하더라도 에러를 발생시키지 않습니다. unknown은 타입 추론이 어려운 경우 사용할 수 있는 타입이며 이후 해당 값을 사용할 때는 강제적으로 반드시 타입을 명시해야합니다. 보통 이러한 과정을 타입 좁히기(Type Narrowing) 패턴이라고 합니다.   
+any 는 되도록이면 사용을 지양해야 하지만 점진적으로 마이그레이션 및 타입 스크립트를 지원하지 않는 서드파티 라이브러리에서 사용하는 편이 좋으며, unknown은 어떤 타입에 데이터가 들어오는지 모르는 경우에 사용 합니다.
+
+- keywords: Type Safety, Type Checking, Type Narrowing, Type Guard, Runtime Validation
 - 꼬리: 
+
+1. 타입 단언(Type Assertion)과 타입 좁히기(Type Narrowing)의 차이는 무엇인가요?
+2. 외부 API의 응답 데이터에 any와 unknown 중 어떤 타입을 사용하시겠습니까?
+3. TypeScript에서 타입을 정의하면 런타임에서도 해당 타입이 보장되나요?
 
 ---
 
