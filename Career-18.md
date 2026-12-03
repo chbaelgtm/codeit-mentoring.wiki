@@ -27,6 +27,8 @@ JavaScript의 일급 객체란 다른 데이터(숫자, 문자열 등)와 마찬
 JavaScript는 Prototype 기반 언어라고 불리며, 여기서 말하는 프로토 타입은 크게 프로토 타입 객체(prototype object)와 프로토 타입 링크(prototype link)를 의미합니다. 프로토 타입 객체는 부모 객체를 나타냅니다. 모든 객체는 자신의 부모 역할을 하는 프로토 타입 객체와 연결되어 있으며 이를 통해 프로토 타입 객체에 정의된 속성을 사용할 수 있습니다.   
 객체 리터럴을 통해 생성한 객체는 프로토 타입 객체로 Object.prototype과 연결이 되어 있습니다. 정확히는 Object() 생성자 함수의 prototype 속성을 가리키게 됩니다. 그리고 이를 탐색 가능하게 해주는게 프로토 타입 링크입니다. 숨겨진 속성으로 `[[Prototype]]`을 지니고 있고 이를 통해 연결된 프로토 타입 객체를 탐색합니다. 이를 프로토 타입 체이닝이라고 부릅니다. 그리고 프로토 타입 객체도 객체이므로 동적으로 변경이 가능하며 이를 통해 기능을 확장할 수도 있습니다. 
 
+(모든 프로토 타입 체이닝의 종착점은 Object.prototype -> null)
+
 - keywords: Prototype-based Inheritance, Prototype Chain, `[[Prototype]]`, prototype, Property Lookup, Class
 - 꼬리: 
 
