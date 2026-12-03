@@ -1,7 +1,10 @@
 ### JavaScript의 단점에 대해서 설명해주세요.
 
-- keywords: 
+- keywords: Dynamic Typing, Weak Typing, Type Coercion, Runtime Error, Single Thread, CPU-bound, TypeScript
 - 꼬리: 
+
+1. TypeScript를 사용하면 JavaScript의 단점을 모두 해결할 수 있나요?
+2. JavaScript에서 CPU 집약적인 작업을 처리할 때 어떤 문제가 발생할 수 있나요? 이를 어떻게 해결할 수 있을까요?
 
 ---
 
