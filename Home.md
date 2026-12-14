@@ -19,6 +19,7 @@
 
 ## 유용한 자료
 
+- https://javascript-web-book.vercel.app/
 - https://protocol-explorer-alpha.vercel.app/
 - https://designed-to-scale.vercel.app/
 - https://colorhunt.co/
