@@ -22,3 +22,4 @@
 - https://protocol-explorer-alpha.vercel.app/
 - https://designed-to-scale.vercel.app/
 - https://colorhunt.co/
+- https://uiuxdex.com/
